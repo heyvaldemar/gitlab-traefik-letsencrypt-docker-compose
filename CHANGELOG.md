@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.9.8] - 2026-12-16
+
 ### Changed
 
 - **`gitlab/gitlab-ee:19.6.3-ee.0` moved to `gitlab/gitlab-ee:19.6.4-ee.0`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
@@ -517,7 +521,8 @@ v1.2.0.
   reconfigure and database migrations, and requires the sign-in page to
   answer 200 through Traefik.
 
-[Unreleased]: https://github.com/heyvaldemar/gitlab-traefik-letsencrypt-docker-compose/compare/v1.9.7...HEAD
+[Unreleased]: https://github.com/heyvaldemar/gitlab-traefik-letsencrypt-docker-compose/compare/v1.9.8...HEAD
+[1.9.8]: https://github.com/heyvaldemar/gitlab-traefik-letsencrypt-docker-compose/compare/v1.9.7...v1.9.8
 [1.9.7]: https://github.com/heyvaldemar/gitlab-traefik-letsencrypt-docker-compose/compare/v1.9.6...v1.9.7
 [1.9.6]: https://github.com/heyvaldemar/gitlab-traefik-letsencrypt-docker-compose/compare/v1.9.5...v1.9.6
 [1.9.5]: https://github.com/heyvaldemar/gitlab-traefik-letsencrypt-docker-compose/compare/v1.9.4...v1.9.5
