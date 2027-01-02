@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-_(no unreleased changes yet)_
+### Changed
+
+- **`gitlab/gitlab-ee:19.6.4-ee.0` moved to `gitlab/gitlab-ee:19.7.0-ee.0`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
 
 ## [1.9.11] - 2026-12-19
 
